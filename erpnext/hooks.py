@@ -74,6 +74,7 @@ get_help_messages = "erpnext.utilities.activation.get_help_messages"
 leaderboards = "erpnext.startup.leaderboard.get_leaderboards"
 filters_config = "erpnext.startup.filters.get_filters_config"
 additional_print_settings = "erpnext.controllers.print_settings.get_print_settings"
+get_letter_head_preview_context = "erpnext.controllers.letter_head.get_letter_head_preview_context"
 
 on_session_creation = "erpnext.portal.utils.create_customer_or_supplier"
 
